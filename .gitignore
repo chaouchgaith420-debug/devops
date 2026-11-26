@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.next/
+.expo/
+*.db
+*.db-journal
+*.mv.db
+*.trace.db
+.env
+.env.local
+.DS_Store
+Thumbs.db
+target/
+data/
+.idea/
+*.iml

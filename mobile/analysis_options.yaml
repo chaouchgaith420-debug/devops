@@ -1,0 +1,7 @@
+# See https://dart.dev/tools/analysis
+
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_const_constructors: false

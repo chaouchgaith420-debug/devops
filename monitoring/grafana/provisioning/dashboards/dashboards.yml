@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: Autoecole
+    orgId: 1
+    folder: Autoecole
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards

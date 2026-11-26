@@ -1,0 +1,16 @@
+title = "autoecole"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Cle JWT locale de demonstration. En production, definir la variable JWT_SECRET."
+regexTarget = "line"
+regexes = [
+  '''permiplus-local-dev-key-not-a-credential-32b''',
+]
+paths = [
+  '''node_modules''',
+  '''(.*)/target/''',
+  '''(.*)\.mv\.db''',
+]
