@@ -113,6 +113,13 @@ jobs:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
+      - name: Lint Dockerfile with Hadolint
+        uses: hadolint/hadolint-action@v3.5.0
+        with:
+          dockerfile: backend/Dockerfile
+          config: .hadolint.yaml
+          failure-threshold: warning
+
       - name: Build Docker image
         working-directory: backend
         run: docker build -t "${{ steps.secrets.outputs.image }}" -t autoecole:latest .
