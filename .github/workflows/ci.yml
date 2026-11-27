@@ -80,7 +80,16 @@ jobs:
 
       - name: Compile Java
         working-directory: backend
-        run: mvn -B compile
+        run: |
+          set +e
+          mvn -B -e compile > compile.log 2>&1
+          code=$?
+          if [ "$code" -ne 0 ]; then
+            tail -n 40 compile.log | while IFS= read -r line; do
+              echo "::error::$line"
+            done
+          fi
+          exit $code
 
       - name: Build Java project with Maven
         working-directory: backend
