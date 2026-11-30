@@ -127,4 +127,4 @@ docker compose up -d
 - Le tableau JVM, CPU et HTTP est dans le dossier Autoecole
 - L'application doit tourner sur la machine pour que Prometheus la collecte sur `host.docker.internal:8082`
 
-Import manuel du dashboard Spring Boot : Grafana, Create, Import, ID `11378`.
+Le dashboard Spring Boot 11378 est provisionne : http://127.0.0.1:3001/d/spring_boot_21/spring-boot-2-1-system-monitor
