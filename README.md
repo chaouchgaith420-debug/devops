@@ -81,7 +81,7 @@ autoecole/
 
 Pipeline GitHub Actions : `.github/workflows/ci.yml`.
 
-Il enchaine Gitleaks, `mvn clean package`, SpotBugs, SonarCloud, Hadolint, le build Docker, un test de l'image, Trivy, puis le push de l'image.
+Il enchaine Gitleaks, `mvn clean package`, SpotBugs, SonarCloud, le build Docker, un test de l'image, Trivy, puis le push de l'image.
 
 Secrets a creer dans GitHub (Settings, Secrets and variables, Actions) :
 
