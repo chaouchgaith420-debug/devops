@@ -1,0 +1,11 @@
+**/node_modules
+**/dist
+**/.next
+**/target
+**/data
+**/.git
+mobile
+monitoring
+web
+backend
+*.md
