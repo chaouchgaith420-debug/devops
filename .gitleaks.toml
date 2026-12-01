@@ -7,7 +7,8 @@ useDefault = true
 description = "Cle JWT locale de demonstration. En production, definir la variable JWT_SECRET."
 regexTarget = "line"
 regexes = [
-  '''permiplus-local-dev-key-not-a-credential-32b''',
+    '''permiplus-local-dev-key-not-a-credential-32b''',
+    '''admin:admin''',
 ]
 paths = [
   '''node_modules''',

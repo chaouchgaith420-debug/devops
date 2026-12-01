@@ -171,8 +171,8 @@ jobs:
             echo "Grafana or Prometheus not ready"
             exit 1
           fi
-          curl -fsS -u admin:admin http://localhost:3001/api/datasources
-          curl -fsS -u admin:admin "http://localhost:3001/api/search?type=dash-db"
+          curl -fsS http://localhost:3001/api/datasources
+          curl -fsS "http://localhost:3001/api/search?type=dash-db"
           up=0
           for i in $(seq 1 20); do
             if curl -fsS http://localhost:9090/api/v1/targets | grep -q '"health":"up"'; then
